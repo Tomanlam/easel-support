@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light dark;
+  font: 100%/1.65 system-ui, sans-serif;
+  color: CanvasText;
+  background: Canvas;
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 5vw, 2.5rem) 2rem;
+}
+
+header,
+footer {
+  padding-block: 1rem;
+  border-block-end: 1px solid GrayText;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+a {
+  color: LinkText;
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.2em;
+}
+
+nav [aria-current="page"] {
+  font-weight: 700;
+}
+
+h1 {
+  margin: 2rem 0 0.25rem;
+  font-size: clamp(2.25rem, 7vw, 3.25rem);
+  line-height: 1.1;
+}
+
+h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+.intro {
+  font-size: 1.1rem;
+}
+
+section {
+  margin-block-start: 1.8rem;
+}
+
+footer {
+  margin-block-start: 2rem;
+  border-block-start: 1px solid GrayText;
+  border-block-end: 0;
+}
